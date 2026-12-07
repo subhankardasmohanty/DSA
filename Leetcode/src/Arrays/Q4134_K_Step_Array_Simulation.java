@@ -1,5 +1,7 @@
 package Arrays;
 
+import java.util.Arrays;
+
 public class Q4134_K_Step_Array_Simulation {
 
     public int[] simulateArray(int[] nums, int k) {
